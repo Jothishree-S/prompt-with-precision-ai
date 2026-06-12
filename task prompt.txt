@@ -1,0 +1,14 @@
+task = input("Enter the task: ")
+audience = input("Enter the target audience: ")
+word_limit = input("Enter the word limit: ")
+output_format = input("Enter the output format: ")
+
+prompt = f"""
+Task: {task}
+Audience: {audience}
+Word Limit: {word_limit}
+Output Format: {output_format}
+"""
+
+print("\nGenerated Structured Prompt:")
+print(prompt)
